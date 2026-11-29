@@ -30,3 +30,14 @@ print(cities)
 # ['Delhi', 'Bengaluru']
 # ['Pune', 'Delhi', 'Bengaluru', 'Chennai', 'Kolkata']
 # ['Pune', 'Bengaluru', 'Chennai', 'Kolkata']
+
+# -----------------------------------------------------------------
+# Tuples - fixed records
+# -----------------------------------------------------------------
+product_record = ("Wireless Earbuds", 3890.65, 1)   # (name, price, category_id)
+print(product_record[0])   # Wireless Earbuds
+print(product_record[1])   # 3890.65
+
+# The line below would raise a TypeError if uncommented, because
+# tuples cannot be changed after creation:
+# product_record[0] = "New Name"
