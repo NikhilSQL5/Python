@@ -41,3 +41,17 @@ print(product_record[1])   # 3890.65
 # The line below would raise a TypeError if uncommented, because
 # tuples cannot be changed after creation:
 # product_record[0] = "New Name"
+
+# -----------------------------------------------------------------
+# Sets - unique values and set operations
+# -----------------------------------------------------------------
+order_cities = ["Mumbai", "Delhi", "Mumbai", "Chennai", "Delhi"]
+unique_cities = set(order_cities)
+print(unique_cities)   # duplicates removed, order not guaranteed
+
+vip_customers = {"Kavya", "Rohan", "Priya"}
+returning_customers = {"Rohan", "Priya", "Ananya"}
+
+print(vip_customers & returning_customers)   # intersection
+print(vip_customers | returning_customers)   # union
+print(vip_customers - returning_customers)   # difference
