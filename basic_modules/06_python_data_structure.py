@@ -55,3 +55,8 @@ returning_customers = {"Rohan", "Priya", "Ananya"}
 print(vip_customers & returning_customers)   # intersection
 print(vip_customers | returning_customers)   # union
 print(vip_customers - returning_customers)   # difference
+
+
+print(vip_customers & returning_customers)   # intersection
+print(vip_customers | returning_customers)   # union
+print(vip_customers - returning_customers)   # difference
